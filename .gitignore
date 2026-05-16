@@ -50,3 +50,6 @@ yarn-error.log*
 /docs
 
 /anchor/target
+
+# IDE - Windsurf
+.windsurf/
